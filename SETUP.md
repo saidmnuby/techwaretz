@@ -139,7 +139,7 @@ Kabla ya public launch: configure HTTPS, owner credentials, SMTP na Google runti
 
 ## Fomu ya mradi
 
-`privacy.html` ni ukurasa wa faragha unaojitegemea wenye EN/SW na muonekano wa light/system/dark. Viungo vipo kwenye footer na fomu za usajili. Ridhaa ya Privacy Policy inaombwa wakati wa kufungua akaunti mpya pekee; login haiulizi tena. Fomu ya mradi ina ridhaa yake ya masharti ya huduma, si kukubali sera upya. Privacy contact iliyoidhinishwa ni `saidmnuby@elimutaifa.co.tz`; haibadilishi recipient ya oda au SMTP. Mailbox hiyo haijajaribiwa. Sera inaeleza retention ya sasa ya mikono; hakuna automatic deletion iliyoongezwa.
+`privacy.html` ni ukurasa wa faragha unaojitegemea wenye EN/SW na muonekano wa light/system/dark. Viungo vipo kwenye footer na fomu za usajili. Ridhaa ya Privacy Policy inaombwa wakati wa kufungua akaunti mpya pekee; login haiulizi tena. Fomu ya mradi ina ridhaa yake ya masharti ya huduma, si kukubali sera upya. Privacy contact iliyoidhinishwa ni `+255715874294` au `techwaretz@elimutaifa.co.tz`; haibadilishi recipient ya oda au SMTP. Mailbox hiyo haijajaribiwa. Sera inaeleza retention ya sasa ya mikono; hakuna automatic deletion iliyoongezwa.
 
 `request.php` ina hatua za kukusanya requirements, maswali yanayofuata aina ya website na review ya majibu kabla ya kutuma. Draft inawekwa kwenye browser ya mteja; kuhifadhi draft hakutumi oda au email. Oda inahitaji login pamoja na email iliyothibitishwa. Majibu ya ziada yanahifadhiwa kwenye order JSON iliyopo; muhtasari unaosomeka hutumwa kwenye column iliyopo ya Project details, kwa hiyo hakuna mabadiliko ya columns za Google Sheet yanayohitajika.
 
